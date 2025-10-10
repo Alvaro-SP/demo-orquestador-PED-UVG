@@ -1,0 +1,7 @@
+python-terraform
+docker
+paramiko
+requests
+boto3
+flask
+python-dotenv
